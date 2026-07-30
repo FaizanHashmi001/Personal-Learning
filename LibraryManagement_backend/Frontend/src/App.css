@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  }
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f5f5f5;
+color: #222;
+}
+
+.library-container {
+width: 90%;
+max-width: 1100px;
+margin: 40px auto;
+}
+
+h1 {
+text-align: center;
+margin-bottom: 30px;
+}
+
+.card {
+background: white;
+padding: 25px;
+margin-bottom: 20px;
+border-radius: 8px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+margin-top: 0;
+margin-bottom: 20px;
+}
+
+form {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 12px;
+}
+
+input {
+width: 100%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+font-size: 15px;
+}
+
+button {
+padding: 10px 16px;
+border: none;
+border-radius: 5px;
+background: #222;
+color: white;
+cursor: pointer;
+}
+
+button:hover {
+background: #444;
+}
+
+form button {
+grid-column: 1 / 3;
+}
+
+.row {
+display: flex;
+gap: 10px;
+}
+
+.row input {
+flex: 1;
+}
+
+.details {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 10px;
+}
+
+.details p {
+margin: 5px 0;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+th,
+td {
+padding: 12px;
+border: 1px solid #ddd;
+text-align: left;
+}
+
+th {
+background: #eee;
+}
+
+@media (max-width: 700px) {
+form {
+grid-template-columns: 1fr;
+}
+
+form button {
+grid-column: 1;
+}
+
+.row {
+flex-direction: column;
+}
+
+.details {
+grid-template-columns: 1fr;
+}
+}
